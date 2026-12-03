@@ -6,7 +6,7 @@
 Summary:	Replace text strings based on regular expressions
 Name:		apache-%{mod_name}
 Version:	0.1.0
-Release:	15
+Release:	16
 Group:		System/Servers
 License:	BSD
 URL:		https://mod-replace.sourceforge.net/
